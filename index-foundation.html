@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-bs-theme="light">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Pessoal</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/foundation-sites@6.7.5/dist/css/foundation.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/foundation-sites@6.7.5/dist/js/foundation.min.js"></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body class="bg-body">
+    <div class="top-bar sticky" data-sticky data-margin-top="0" id="top">
+        <div class="grid-container">
+            <div class="top-bar-left">
+                <ul class="dropdown menu" data-dropdown-menu>
+                    <li class="menu-text">
+                        <i class="fa-solid fa-code"></i> Meu Portfólio
+                    </li>
+                </ul>
+            </div>
+
+            <div class="top-bar-right">
+                <ul class="menu" data-responsive-menu="accordion medium-dropdown">
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#habilidades">Habilidades</a></li>
+                    <li><a href="#projetos">Projetos</a></li>
+                    <li><a href="#interesses">Interesses</a></li>
+                    <li><a href="#contato">Contato</a></li>
+
+                    <li class="menu-text show-for-medium">Tema</li>
+                    <li>
+                        <button id="themeToggle" class="button small hollow">
+                            <i class="fa-solid fa-moon"></i>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <header id="top" class="section-padding">
+        <div class="grid-container">
+            <div class="grid-x grid-margin-x align-middle">
+                <div class="cell small-12 large-4 text-center">
+                    <img class="profile-img shadow-sm" src="assets/img/119868350.jpg" alt="Foto de perfil">
+
+                    <div class="margin-top-1">
+                        <span class="label primary">Sistemas de Informação</span>
+                        <span class="label secondary">UFLA</span>
+                    </div>
+                </div>
+
+                <div class="cell small-12 large-8">
+                    <h1 class="margin-bottom-1">
+                        Olá! Eu sou o <span class="text-primary">Robson!</span>
+                    </h1>
+
+                    <p class="lead text-secondary margin-bottom-2">Estudante do curso de Sistemas de Informação,
+                        interessado em desenvolvimento web e em aprender mais sobre tecnologias e computação.</p>
+
+                    <div class="button-group stacked-for-small">
+                        <a class="button primary" href="#projetos">
+                            <i class="fa-solid fa-diagram-project"></i> Ver projetos
+                        </a>
+                        <a class="button hollow primary" href="#contato">
+                            <i class="fa-solid fa-envelope"></i> Contato
+                        </a>
+                        <a class="button hollow secondary" href="https://github.com/ferr-robson/" target="_blank">
+                            <i class="fa-brands fa-github"></i> GitHub
+                        </a>
+                        <a class="button hollow secondary" href="https://www.linkedin.com/in/ferr-robson/"
+                            target="_blank">
+                            <i class="fa-brands fa-linkedin"></i> LinkedIn
+                        </a>
+                    </div>
+                    <hr>
+                    <div class="grid-x grid-margin-x">
+                        <div class="cell small-12 medium-6">
+                            <div class="card custom-card">
+                                <div class="card-section">
+                                    <div class="media-object">
+                                        <div class="media-object-section">
+                                            <i class="fa-solid fa-graduation-cap text-primary"></i>
+                                        </div>
+                                        <div class="media-object-section">
+                                            <strong>Curso</strong>
+                                        </div>
+                                    </div>
+                                    <p>Bacharelado em Sistemas de Informação - Universidade Federal de Lavras (UFLA).
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="cell small-12 medium-6">
+                            <div class="card custom-card">
+                                <div class="card-section">
+                                    <div class="media-object">
+                                        <div class="media-object-section">
+                                            <i class="fa-solid fa-bullseye text-primary"></i>
+                                        </div>
+                                        <div class="media-object-section">
+                                            <strong>Objetivo</strong>
+                                        </div>
+                                    </div>
+                                    <p>Atuar com desenvolvimento web e engenharia de dados, aplicando conhecimentos em
+                                        sistemas, bancos de dados e soluções em nuvem.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="pb-5">
+        <section id="sobre" class="section-padding">
+            <div class="grid-container">
+                <div class="margin-bottom-2">
+                    <h2 class="section-title">Sobre</h2>
+                    <p class="text-secondary">Sou estudante de Sistemas de Informação com formação técnica em
+                        Informática e Administração.</p>
+
+                    <p class="text-secondary">Atuo desde 2021 com desenvolvimento web utilizando Laravel, Vue.js e
+                        MySQL, aplicando metodologias ágeis como Scrum e Kanban em equipes reduzidas.</p>
+
+                    <p class="text-secondary">Recentemente, expandi minha atuação para a área de dados, com experiência
+                        em engenharia e análise utilizando AWS, incluindo construção de datalakes, modelagem dimensional
+                        e visualização de dados com QuickSight.</p>
+                </div>
+
+                <div class="grid-x grid-margin-x">
+                    <div class="cell small-12 large-7">
+                        <div class="card custom-card">
+                            <div class="card-section">
+                                <p class="margin-bottom-1">Tenho experiência prática em desenvolvimento web e engenharia
+                                    de dados, criando aplicações e soluções baseadas em dados.</p>
+
+                                <p class="text-secondary">Nesta página, apresento minhas habilidades, interesses e
+                                    projetos desenvolvidos.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cell small-12 large-5">
+                        <div class="card custom-card">
+                            <div class="card-section">
+                                <h3 class="subtitle">Informações rápidas</h3>
+
+                                <ul class="no-bullet">
+                                    <li class="media-object margin-bottom-1">
+                                        <div class="media-object-section">
+                                            <i class="fa-solid fa-location-dot text-primary"></i>
+                                        </div>
+                                        <div class="media-object-section">
+                                            <strong>Cidade:</strong> Lavras/MG
+                                        </div>
+                                    </li>
+
+                                    <li class="media-object margin-bottom-1">
+                                        <div class="media-object-section">
+                                            <i class="fa-solid fa-language text-primary"></i>
+                                        </div>
+                                        <div class="media-object-section">
+                                            <strong>Idiomas:</strong> Português, Inglês (Avançado)
+                                        </div>
+                                    </li>
+
+                                    <li class="media-object">
+                                        <div class="media-object-section">
+                                            <i class="fa-solid fa-laptop-code text-primary"></i>
+                                        </div>
+                                        <div class="media-object-section">
+                                            <strong>Área:</strong> Desenvolvimento Web
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="habilidades" class="section-padding">
+            <div class="grid-container">
+                <div class="section-title margin-bottom-2">
+                    <h2 class="section-title-text">Habilidades</h2>
+                    <p class="text-secondary">Tecnologias e competências.</p>
+                </div>
+                <div class="grid-x grid-margin-x">
+                    <div class="cell small-12 large-6">
+                        <div class="card custom-card h-100">
+                            <div class="card-section">
+                                <h3 class="subtitle">Tecnologias</h3>
+                                <div class="tag-group">
+                                    <span class="tag primary">HTML</span>
+                                    <span class="tag primary">CSS</span>
+                                    <span class="tag primary">JavaScript</span>
+                                    <span class="tag primary">Bootstrap</span>
+                                    <span class="tag primary">PHP</span>
+
+                                    <span class="tag warning">Laravel</span>
+                                    <span class="tag warning">Vue.js</span>
+
+                                    <span class="tag success">Python</span>
+                                    <span class="tag success">Django</span>
+                                    <span class="tag success">Pandas</span>
+                                    <span class="tag success">NumPy</span>
+                                    <span class="tag success">PySpark</span>
+                                    <span class="tag success">Matplotlib</span>
+
+                                    <span class="tag alert">MySQL</span>
+                                    <span class="tag alert">Oracle</span>
+                                    <span class="tag alert">DBeaver</span>
+
+                                    <span class="tag dark">AWS S3</span>
+                                    <span class="tag dark">Athena</span>
+                                    <span class="tag dark">Redshift</span>
+                                    <span class="tag dark">Glue</span>
+                                    <span class="tag dark">Lambda</span>
+                                    <span class="tag dark">QuickSight</span>
+
+                                    <span class="tag secondary">Docker</span>
+                                    <span class="tag secondary">Git</span>
+                                    <span class="tag secondary">GitHub</span>
+                                    <span class="tag secondary">GitLab</span>
+                                </div>
+                                <hr>
+                                <h3 class="subtitle">Competências</h3>
+                                <ul class="no-bullet list-spacing">
+                                    <li>Desenvolvimento de aplicações web (Laravel, Vue.js)</li>
+                                    <li>Construção de interfaces responsivas (HTML, CSS)</li>
+                                    <li>Programação orientada a objetos</li>
+                                    <li>Manipulação de dados com Python</li>
+                                    <li>Modelagem e consulta de dados (SQL)</li>
+                                    <li>Engenharia de dados e datalakes (AWS)</li>
+                                    <li>Visualização de dados</li>
+                                    <li>Integração com APIs</li>
+                                    <li>Metodologias ágeis (Scrum, Kanban)</li>
+                                    <li>Docker e versionamento Git</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cell small-12 large-6">
+                        <div class="card custom-card h-100">
+                            <div class="card-section">
+                                <h3 class="subtitle">Nível de familiaridade</h3>
+                                <div class="skill">
+                                    <div class="skill-header">
+                                        <span>Laravel / Vue.js</span>
+                                        <span class="text-secondary small">Intermediário</span>
+                                    </div>
+                                    <div class="progress">
+                                        <div class="progress-bar" style="width:70%"></div>
+                                    </div>
+                                </div>
+                                <div class="skill">
+                                    <div class="skill-header">
+                                        <span>Python (Dados)</span>
+                                        <span class="text-secondary small">Intermediário</span>
+                                    </div>
+                                    <div class="progress">
+                                        <div class="progress-bar" style="width:65%"></div>
+                                    </div>
+                                </div>
+                                <div class="skill">
+                                    <div class="skill-header">
+                                        <span>SQL (MySQL / Oracle)</span>
+                                        <span class="text-secondary small">Intermediário</span>
+                                    </div>
+                                    <div class="progress">
+                                        <div class="progress-bar" style="width:70%"></div>
+                                    </div>
+                                </div>
+                                <div class="skill">
+                                    <div class="skill-header">
+                                        <span>AWS</span>
+                                        <span class="text-secondary small">Básico-Intermediário</span>
+                                    </div>
+                                    <div class="progress">
+                                        <div class="progress-bar" style="width:55%"></div>
+                                    </div>
+                                </div>
+                                <div class="skill">
+                                    <div class="skill-header">
+                                        <span>HTML / CSS / JS</span>
+                                        <span class="text-secondary small">Intermediário</span>
+                                    </div>
+                                    <div class="progress">
+                                        <div class="progress-bar" style="width:70%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="projetos" class="section-padding">
+            <div class="grid-container">
+                <div class="section-title margin-bottom-2">
+                    <h2 class="section-title-text">Projetos</h2>
+                    <p class="text-secondary">Alguns trabalhos já desenvolvidos.</p>
+                </div>
+                <div class="grid-x grid-margin-x">
+                    <div class="cell small-12 medium-6">
+                        <div class="card custom-card h-100">
+                            <div class="card-section flex-column">
+                                <div class="project-header">
+                                    <h3 class="project-title">Jokenpô</h3>
+                                    <span class="tag secondary">HTML</span>
+                                    <span class="tag secondary">CSS</span>
+                                    <span class="tag secondary">JavaScript</span>
+                                </div>
+                                <p class="text-secondary small">Implementação do jogo com verificação de vitória e
+                                    reinício.</p>
+                                <ul class="small project-list">
+                                    <li>Manipulação do DOM</li>
+                                    <li>Animação de jogadas</li>
+                                </ul>
+                                <div class="project-actions">
+                                    <a class="button tiny hollow primary" href="https://github.com/ferr-robson/jokenpo"
+                                        target="_blank" rel="noreferrer">
+                                        <i class="fa-brands fa-github"></i> Repositório
+                                    </a>
+                                    <a class="button tiny primary" href="https://ferr-robson.github.io/jokenpo/"
+                                        target="_blank" rel="noreferrer">
+                                        <i class="fa-solid fa-arrow-up-right-from-square"></i> Demo
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cell small-12 medium-6">
+                        <div class="card custom-card h-100">
+                            <div class="card-section flex-column">
+                                <div class="project-header">
+                                    <h3 class="project-title">Página Pessoal</h3>
+                                    <span class="tag secondary">HTML</span>
+                                    <span class="tag secondary">Bootstrap</span>
+                                    <span class="tag secondary">FontAwesome</span>
+                                </div>
+                                <p class="text-secondary small">Implementação de página pessoal com seções e navegação.
+                                </p>
+                                <ul class="small project-list">
+                                    <li>Classes do Bootstrap</li>
+                                    <li>Grid do Bootstrap</li>
+                                    <li>Componentes (cards, navbar)</li>
+                                </ul>
+                                <div class="project-actions">
+                                    <a class="button tiny hollow primary"
+                                        href="https://github.com/ferr-robson/personal_page" target="_blank"
+                                        rel="noreferrer">
+                                        <i class="fa-brands fa-github"></i> Repositório
+                                    </a>
+                                    <a class="button tiny primary" href="https://ferr-robson.github.io/personal_page/"
+                                        target="_blank" rel="noreferrer">
+                                        <i class="fa-solid fa-arrow-up-right-from-square"></i> Demo
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="interesses" class="section-padding">
+            <div class="grid-container">
+                <div class="section-title margin-bottom-2">
+                    <h2 class="section-title-text">Interesses</h2>
+                    <p class="text-secondary">Áreas que eu gosto de estudar/pesquisar.</p>
+                </div>
+                <div class="grid-x grid-margin-x">
+                    <div class="cell small-12 large-6">
+                        <div class="card custom-card h-100">
+                            <div class="card-section">
+                                <ul class="no-bullet list-spacing mb-0">
+                                    <li>Desenvolvimento Web (Full Stack)</li>
+                                    <li>Engenharia e Análise de Dados</li>
+                                    <li>Computação em Nuvem (AWS)</li>
+                                    <li>Algoritmos e Estruturas de Dados</li>
+                                    <li>Arquitetura de Software</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cell small-12 large-6">
+                        <div class="card custom-card h-100">
+                            <div class="card-section">
+                                <h3 class="subtitle">Atividades</h3>
+                                <p class="text-secondary">Participo de projetos acadêmicos e gosto de aprender criando
+                                    coisas.</p>
+                                <div class="tag-group">
+                                    <span class="tag light">
+                                        <i class="fa-solid fa-book"></i> Estudos
+                                    </span>
+                                    <span class="tag light">
+                                        <i class="fa-solid fa-people-group"></i> Trabalho em equipe
+                                    </span>
+                                    <span class="tag light">
+                                        <i class="fa-solid fa-terminal"></i> Projetos práticos
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="contato" class="section-padding">
+            <div class="grid-container">
+
+                <!-- Título -->
+                <div class="section-title margin-bottom-2">
+                    <h2 class="section-title-text">Contato</h2>
+                    <p class="text-secondary">Como falar comigo.</p>
+                </div>
+
+                <div class="grid-x">
+
+                    <!-- Coluna única -->
+                    <div class="cell small-12">
+
+                        <div class="card custom-card">
+                            <div class="card-section">
+
+                                <ul class="no-bullet contact-list">
+
+                                    <li class="contact-item">
+                                        <i class="fa-solid fa-envelope text-primary"></i>
+                                        <span>robson.santos.rs27@gmail.com</span>
+                                    </li>
+
+                                    <li class="contact-item">
+                                        <i class="fa-brands fa-github text-primary"></i>
+                                        <a href="https://github.com/ferr-robson/" target="_blank" rel="noreferrer">
+                                            github.com/ferr-robson
+                                        </a>
+                                    </li>
+
+                                    <li class="contact-item">
+                                        <i class="fa-brands fa-linkedin text-primary"></i>
+                                        <a href="https://www.linkedin.com/in/ferr-robson/" target="_blank"
+                                            rel="noreferrer">
+                                            linkedin.com/in/ferr-robson
+                                        </a>
+                                    </li>
+
+                                </ul>
+
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="border-top py-4">
+        <div class="grid-container">
+            <div class="grid-x grid-padding-x align-justify">
+
+                <div class="cell small-12 medium-6">
+                    <small class="text-secondary">
+                        © <span id="year"></span> Página Pessoal — Robson
+                    </small>
+                </div>
+
+                <div class="cell small-12 medium-6 text-right">
+                    <small class="text-secondary">
+                        Feito com HTML + Foundation + CSS/JS
+                    </small>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>

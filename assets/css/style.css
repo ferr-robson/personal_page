@@ -1,4 +1,3 @@
-/* Ajusta tamanho da imagem de perfil */
 .profile-img {
     width: 160px;
     height: 160px;
@@ -6,7 +5,154 @@
     border: 4px solid rgba(255, 255, 255, 0.7);
 }
 
-/* Melhorar espaçamento do âncora/título (por causa da navbar fixa) */
 section {
     scroll-margin-top: 90px;
+}
+
+.section-padding {
+  padding: 2.5rem 0;
+}
+
+.section-title-text {
+  font-size: 1.4rem;
+  margin-bottom: 0.25rem;
+}
+
+.text-secondary {
+  color: #6c757d;
+}
+
+.small {
+  font-size: 0.85rem;
+}
+
+.custom-card {
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+}
+
+.project-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  margin-bottom: 0.5rem;
+}
+
+.project-title {
+  font-size: 1rem;
+  margin-right: 0.5rem;
+}
+
+.tag {
+  font-size: 0.7rem;
+  padding: 0.25rem 0.5rem;
+  border-radius: 999px;
+  background: #6c757d;
+  color: #fff;
+}
+
+.project-actions {
+  margin-top: auto;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.project-list {
+  margin-bottom: 1rem;
+}
+
+.section-padding {
+  padding: 2.5rem 0;
+}
+
+.section-title-text {
+  font-size: 1.4rem;
+  margin-bottom: 0.25rem;
+}
+
+.subtitle {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+.text-secondary {
+  color: #6c757d;
+}
+
+.list-spacing li {
+  margin-bottom: 0.5rem;
+}
+
+.tag-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.tag {
+  font-size: 0.75rem;
+  padding: 0.35rem 0.6rem;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  color: #fff;
+}
+
+.tag.light {
+  background: #f8f9fa;
+  color: #212529;
+  border: 1px solid #dee2e6;
+}
+
+.custom-card {
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+}
+
+.section-padding {
+  padding: 2.5rem 0;
+}
+
+.section-title-text {
+  font-size: 1.4rem;
+  margin-bottom: 0.25rem;
+}
+
+.text-secondary {
+  color: #6c757d;
+}
+
+.custom-card {
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+}
+
+.contact-list {
+  margin: 0;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.contact-item:last-child {
+  margin-bottom: 0;
+}
+
+.contact-item a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.contact-item a:hover {
+  text-decoration: underline;
+}
+
+.text-primary {
+  color: #0d6efd;
 }

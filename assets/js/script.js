@@ -1,14 +1,10 @@
-// Seleciona elementos
 var root = document.documentElement;
 var btn = document.getElementById("themeToggle");
 
-// Função para aplicar o tema
 function applyTheme(theme) {
-    // Define o tema no HTML
     root.setAttribute("data-bs-theme", theme);
-    // Salva no localStorage
+
     localStorage.setItem("theme", theme);
-    // Se o botão existir, atualiza o ícone
     if (btn) {
         if (theme === "dark") {
             btn.innerHTML = '<i class="fa-solid fa-sun"></i>';
@@ -18,7 +14,6 @@ function applyTheme(theme) {
     }
 }
 
-// Verifica se já existe tema salvo
 var savedTheme = localStorage.getItem("theme");
 
 if (savedTheme) {
@@ -27,7 +22,6 @@ if (savedTheme) {
     applyTheme("light");
 }
 
-// Evento de clique no botão
 if (btn) {
     btn.addEventListener("click", function () {
         var currentTheme = root.getAttribute("data-bs-theme");
